@@ -556,6 +556,38 @@
    "model": "darae",
    "texture": "tex/kid8.webp"
   },
+  "kid9": {
+   "model": "yeoul-a",
+   "texture": "tex/kid9.webp"
+  },
+  "kid10": {
+   "model": "yeoul-b",
+   "texture": "tex/kid10.webp"
+  },
+  "kid11": {
+   "model": "maru",
+   "texture": "tex/kid11.webp"
+  },
+  "kid12": {
+   "model": "darae",
+   "texture": "tex/kid12.webp"
+  },
+  "kid13": {
+   "model": "yeoul-a",
+   "texture": "tex/kid13.webp"
+  },
+  "kid14": {
+   "model": "yeoul-b",
+   "texture": "tex/kid14.webp"
+  },
+  "kid15": {
+   "model": "maru",
+   "texture": "tex/kid15.webp"
+  },
+  "kid16": {
+   "model": "darae",
+   "texture": "tex/kid16.webp"
+  },
   "staff1": {
    "model": "teacher-gil",
    "texture": "tex/staff1.webp"
