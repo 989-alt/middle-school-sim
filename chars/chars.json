@@ -1,0 +1,581 @@
+{
+ "clips": [
+  "idle",
+  "walk",
+  "run",
+  "talk",
+  "wave",
+  "bow",
+  "knock",
+  "surprise",
+  "give",
+  "stop",
+  "stumble",
+  "mop",
+  "phone",
+  "sit",
+  "sit_talk",
+  "sit_raise",
+  "sit_write",
+  "sit_phone"
+ ],
+ "models": {
+  "yeoul-a": {
+   "src": "yeoul-a.glb",
+   "height": 1.45,
+   "clips": {
+    "idle": {
+     "duration": 3.0,
+     "loop": true
+    },
+    "walk": {
+     "duration": 0.4031,
+     "loop": true,
+     "distance": 1.4108
+    },
+    "run": {
+     "duration": 0.365,
+     "loop": true,
+     "distance": 2.0077
+    },
+    "talk": {
+     "duration": 2.8,
+     "loop": true
+    },
+    "wave": {
+     "duration": 1.9,
+     "loop": false
+    },
+    "bow": {
+     "duration": 1.5,
+     "loop": false
+    },
+    "knock": {
+     "duration": 1.2,
+     "loop": false
+    },
+    "surprise": {
+     "duration": 1.4,
+     "loop": false
+    },
+    "give": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "stop": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "stumble": {
+     "duration": 1.3,
+     "loop": false
+    },
+    "mop": {
+     "duration": 1.6,
+     "loop": true
+    },
+    "phone": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit": {
+     "duration": 3.0,
+     "loop": true
+    },
+    "sit_talk": {
+     "duration": 2.8,
+     "loop": true
+    },
+    "sit_raise": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit_write": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit_phone": {
+     "duration": 2.4,
+     "loop": true
+    }
+   }
+  },
+  "yeoul-b": {
+   "src": "yeoul-b.glb",
+   "height": 1.48,
+   "clips": {
+    "idle": {
+     "duration": 3.0,
+     "loop": true
+    },
+    "walk": {
+     "duration": 0.4114,
+     "loop": true,
+     "distance": 1.44
+    },
+    "run": {
+     "duration": 0.3726,
+     "loop": true,
+     "distance": 2.0492
+    },
+    "talk": {
+     "duration": 2.8,
+     "loop": true
+    },
+    "wave": {
+     "duration": 1.9,
+     "loop": false
+    },
+    "bow": {
+     "duration": 1.5,
+     "loop": false
+    },
+    "knock": {
+     "duration": 1.2,
+     "loop": false
+    },
+    "surprise": {
+     "duration": 1.4,
+     "loop": false
+    },
+    "give": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "stop": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "stumble": {
+     "duration": 1.3,
+     "loop": false
+    },
+    "mop": {
+     "duration": 1.6,
+     "loop": true
+    },
+    "phone": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit": {
+     "duration": 3.0,
+     "loop": true
+    },
+    "sit_talk": {
+     "duration": 2.8,
+     "loop": true
+    },
+    "sit_raise": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit_write": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit_phone": {
+     "duration": 2.4,
+     "loop": true
+    }
+   }
+  },
+  "maru": {
+   "src": "maru.glb",
+   "height": 1.46,
+   "clips": {
+    "idle": {
+     "duration": 3.0,
+     "loop": true
+    },
+    "walk": {
+     "duration": 0.4059,
+     "loop": true,
+     "distance": 1.4205
+    },
+    "run": {
+     "duration": 0.3676,
+     "loop": true,
+     "distance": 2.0215
+    },
+    "talk": {
+     "duration": 2.8,
+     "loop": true
+    },
+    "wave": {
+     "duration": 1.9,
+     "loop": false
+    },
+    "bow": {
+     "duration": 1.5,
+     "loop": false
+    },
+    "knock": {
+     "duration": 1.2,
+     "loop": false
+    },
+    "surprise": {
+     "duration": 1.4,
+     "loop": false
+    },
+    "give": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "stop": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "stumble": {
+     "duration": 1.3,
+     "loop": false
+    },
+    "mop": {
+     "duration": 1.6,
+     "loop": true
+    },
+    "phone": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit": {
+     "duration": 3.0,
+     "loop": true
+    },
+    "sit_talk": {
+     "duration": 2.8,
+     "loop": true
+    },
+    "sit_raise": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit_write": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit_phone": {
+     "duration": 2.4,
+     "loop": true
+    }
+   }
+  },
+  "darae": {
+   "src": "darae.glb",
+   "height": 1.45,
+   "clips": {
+    "idle": {
+     "duration": 3.0,
+     "loop": true
+    },
+    "walk": {
+     "duration": 0.4031,
+     "loop": true,
+     "distance": 1.4108
+    },
+    "run": {
+     "duration": 0.365,
+     "loop": true,
+     "distance": 2.0077
+    },
+    "talk": {
+     "duration": 2.8,
+     "loop": true
+    },
+    "wave": {
+     "duration": 1.9,
+     "loop": false
+    },
+    "bow": {
+     "duration": 1.5,
+     "loop": false
+    },
+    "knock": {
+     "duration": 1.2,
+     "loop": false
+    },
+    "surprise": {
+     "duration": 1.4,
+     "loop": false
+    },
+    "give": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "stop": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "stumble": {
+     "duration": 1.3,
+     "loop": false
+    },
+    "mop": {
+     "duration": 1.6,
+     "loop": true
+    },
+    "phone": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit": {
+     "duration": 3.0,
+     "loop": true
+    },
+    "sit_talk": {
+     "duration": 2.8,
+     "loop": true
+    },
+    "sit_raise": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit_write": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit_phone": {
+     "duration": 2.4,
+     "loop": true
+    }
+   }
+  },
+  "teacher-gil": {
+   "src": "teacher-gil.glb",
+   "height": 1.65,
+   "clips": {
+    "idle": {
+     "duration": 3.0,
+     "loop": true
+    },
+    "walk": {
+     "duration": 0.4587,
+     "loop": true,
+     "distance": 1.6054
+    },
+    "run": {
+     "duration": 0.4154,
+     "loop": true,
+     "distance": 2.2846
+    },
+    "talk": {
+     "duration": 2.8,
+     "loop": true
+    },
+    "wave": {
+     "duration": 1.9,
+     "loop": false
+    },
+    "bow": {
+     "duration": 1.5,
+     "loop": false
+    },
+    "knock": {
+     "duration": 1.2,
+     "loop": false
+    },
+    "surprise": {
+     "duration": 1.4,
+     "loop": false
+    },
+    "give": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "stop": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "stumble": {
+     "duration": 1.3,
+     "loop": false
+    },
+    "mop": {
+     "duration": 1.6,
+     "loop": true
+    },
+    "phone": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit": {
+     "duration": 3.0,
+     "loop": true
+    },
+    "sit_talk": {
+     "duration": 2.8,
+     "loop": true
+    },
+    "sit_raise": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit_write": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit_phone": {
+     "duration": 2.4,
+     "loop": true
+    }
+   }
+  },
+  "teacher-ok": {
+   "src": "teacher-ok.glb",
+   "height": 1.68,
+   "clips": {
+    "idle": {
+     "duration": 3.0,
+     "loop": true
+    },
+    "walk": {
+     "duration": 0.467,
+     "loop": true,
+     "distance": 1.6346
+    },
+    "run": {
+     "duration": 0.4229,
+     "loop": true,
+     "distance": 2.3262
+    },
+    "talk": {
+     "duration": 2.8,
+     "loop": true
+    },
+    "wave": {
+     "duration": 1.9,
+     "loop": false
+    },
+    "bow": {
+     "duration": 1.5,
+     "loop": false
+    },
+    "knock": {
+     "duration": 1.2,
+     "loop": false
+    },
+    "surprise": {
+     "duration": 1.4,
+     "loop": false
+    },
+    "give": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "stop": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "stumble": {
+     "duration": 1.3,
+     "loop": false
+    },
+    "mop": {
+     "duration": 1.6,
+     "loop": true
+    },
+    "phone": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit": {
+     "duration": 3.0,
+     "loop": true
+    },
+    "sit_talk": {
+     "duration": 2.8,
+     "loop": true
+    },
+    "sit_raise": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit_write": {
+     "duration": 2.4,
+     "loop": true
+    },
+    "sit_phone": {
+     "duration": 2.4,
+     "loop": true
+    }
+   }
+  }
+ },
+ "actors": {
+  "yeoul": {
+   "model": "yeoul-a"
+  },
+  "yeoul-b": {
+   "model": "yeoul-b"
+  },
+  "maru": {
+   "model": "maru"
+  },
+  "darae": {
+   "model": "darae"
+  },
+  "gil": {
+   "model": "teacher-gil"
+  },
+  "ok": {
+   "model": "teacher-ok"
+  },
+  "sodam": {
+   "model": "yeoul-b",
+   "texture": "tex/sodam.webp"
+  },
+  "kid1": {
+   "model": "yeoul-a",
+   "texture": "tex/kid1.webp"
+  },
+  "kid2": {
+   "model": "yeoul-b",
+   "texture": "tex/kid2.webp"
+  },
+  "kid3": {
+   "model": "maru",
+   "texture": "tex/kid3.webp"
+  },
+  "kid4": {
+   "model": "darae",
+   "texture": "tex/kid4.webp"
+  },
+  "kid5": {
+   "model": "yeoul-a",
+   "texture": "tex/kid5.webp"
+  },
+  "kid6": {
+   "model": "yeoul-b",
+   "texture": "tex/kid6.webp"
+  },
+  "kid7": {
+   "model": "maru",
+   "texture": "tex/kid7.webp"
+  },
+  "kid8": {
+   "model": "darae",
+   "texture": "tex/kid8.webp"
+  },
+  "staff1": {
+   "model": "teacher-gil",
+   "texture": "tex/staff1.webp"
+  },
+  "staff2": {
+   "model": "teacher-ok",
+   "texture": "tex/staff2.webp"
+  },
+  "staff3": {
+   "model": "teacher-gil",
+   "texture": "tex/staff3.webp"
+  }
+ },
+ "props": {
+  "paper": [
+   "give"
+  ],
+  "phone": [
+   "phone",
+   "sit_phone"
+  ]
+ }
+}
