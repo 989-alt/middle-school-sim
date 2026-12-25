@@ -52,6 +52,8 @@ areas/f2/f2.prop.cast.webp
 areas/f2/f2.prop.exam.webp
 areas/f2/f2.prop.locker.webp
 areas/f2/f2.prop.mud.webp
+areas/f2/f2.prop.notes.webp
+areas/f2/f2.prop.notesBack.webp
 areas/f2/occluder.glb
 areas/f3/0-0.webp
 areas/f3/0-1.webp
@@ -73,6 +75,7 @@ areas/f3/f3.board.task.webp
 areas/f3/f3.closed.sci.glb
 areas/f3/f3.closed.sci.webp
 areas/f3/f3.prop.lab.webp
+areas/f3/f3.prop.planner.webp
 areas/f3/occluder.glb
 areas/home/0-0.webp
 areas/home/0-1.webp
@@ -91,6 +94,7 @@ areas/lunch/2-0.webp
 areas/lunch/2-1.webp
 areas/lunch/area.json
 areas/lunch/lunch.prop.eat.webp
+areas/lunch/lunch.prop.late.webp
 areas/lunch/lunch.prop.meal.webp
 areas/lunch/lunch.prop.mealLate.webp
 areas/lunch/lunch.prop.mop.glb
@@ -127,8 +131,8 @@ areas/yard/6-1.webp
 areas/yard/6-2.webp
 areas/yard/area.json
 areas/yard/occluder.glb
-assets/index-C6aOK5vi.js
-assets/index-D9TO65hv.css
+assets/index-2PgRzIQY.js
+assets/index-CJN2Ic-T.css
 audio/bgm/exam.mp3
 audio/bgm/lookback.mp3
 audio/bgm/school.mp3
@@ -190,6 +194,7 @@ audio/voice/gil-1n5k7iy-1hyogjn.mp3
 audio/voice/gil-1nq2utx-1yyoyil.mp3
 audio/voice/gil-1q122gg-b1fivh.mp3
 audio/voice/gil-1q4v5y6-1rzrn3b.mp3
+audio/voice/gil-1rse9rp-h8l7rm.mp3
 audio/voice/gil-1sjvyxw-yfhcty.mp3
 audio/voice/gil-1smewh0-148x7iy.mp3
 audio/voice/gil-1tcstjo-86rb3b.mp3
@@ -374,6 +379,7 @@ audio/voice/narr-1ah4k25-1astzlf.mp3
 audio/voice/narr-1b0kwqw-w671gb.mp3
 audio/voice/narr-1b73sfz-e6uzo.mp3
 audio/voice/narr-1bu80op-v0c638.mp3
+audio/voice/narr-1bwg9am-189irjj.mp3
 audio/voice/narr-1c0gicm-84fl7y.mp3
 audio/voice/narr-1c3ly0z-1eli2l6.mp3
 audio/voice/narr-1dh43i0-18lacaq.mp3
@@ -400,6 +406,7 @@ audio/voice/narr-1jnty4b-1wm03d9.mp3
 audio/voice/narr-1jw5tla-gtk16r.mp3
 audio/voice/narr-1k301c5-1wn2her.mp3
 audio/voice/narr-1k3rl5v-1cqdli.mp3
+audio/voice/narr-1k600mn-657xxx.mp3
 audio/voice/narr-1k6qrz-u3zvo2.mp3
 audio/voice/narr-1kk5yrt-1res41q.mp3
 audio/voice/narr-1kotsbx-t27si6.mp3
@@ -434,7 +441,6 @@ audio/voice/narr-1q33yre-1v8owob.mp3
 audio/voice/narr-1q461i-1vof5ut.mp3
 audio/voice/narr-1qo6bwx-18go2ie.mp3
 audio/voice/narr-1qufn11-mh0t91.mp3
-audio/voice/narr-1r06zze-1bbhxpa.mp3
 audio/voice/narr-1rbj3lo-175xpge.mp3
 audio/voice/narr-1rd5yww-160biqp.mp3
 audio/voice/narr-1rgpfvn-1gamygl.mp3
@@ -483,14 +489,15 @@ audio/voice/narr-4c7iz2-3e3ckv.mp3
 audio/voice/narr-4ma1j9-mkvsd8.mp3
 audio/voice/narr-4wzojo-aoa0iv.mp3
 audio/voice/narr-56p00q-1sb4n6j.mp3
+audio/voice/narr-5lnwgt-1q5tpd5.mp3
 audio/voice/narr-5mr62z-1yu0lhz.mp3
 audio/voice/narr-5p780r-1fsk4sb.mp3
-audio/voice/narr-5rw84r-1eve61o.mp3
 audio/voice/narr-5v5383-1a6huro.mp3
 audio/voice/narr-69x0sa-1q5xl93.mp3
 audio/voice/narr-6hqp79-1xxyxbs.mp3
 audio/voice/narr-6jvmwp-2cnuyp.mp3
 audio/voice/narr-6l0m8k-1f9divl.mp3
+audio/voice/narr-6smsn-12geecp.mp3
 audio/voice/narr-6tvt4b-1cbcofw.mp3
 audio/voice/narr-6yum3p-16ff8mi.mp3
 audio/voice/narr-78hjdu-9jq1pd.mp3
@@ -535,7 +542,6 @@ audio/voice/narr-kclwc4-1vi61fz.mp3
 audio/voice/narr-kn200h-10dob0p.mp3
 audio/voice/narr-kslomb-1i8vx1m.mp3
 audio/voice/narr-ktoyil-1f53v3c.mp3
-audio/voice/narr-kzivqh-1ghrll.mp3
 audio/voice/narr-lc2118-12wgn6p.mp3
 audio/voice/narr-lcfcah-iqoqjs.mp3
 audio/voice/narr-ldyaer-d026i3.mp3
@@ -554,6 +560,7 @@ audio/voice/narr-pm7w56-1d9j5gz.mp3
 audio/voice/narr-po677a-lc2aeh.mp3
 audio/voice/narr-qctuxh-11uti5q.mp3
 audio/voice/narr-qfj1bs-4qivl8.mp3
+audio/voice/narr-qharky-qmbcrd.mp3
 audio/voice/narr-qm55ht-e72xjm.mp3
 audio/voice/narr-qs4kgk-1jdyacm.mp3
 audio/voice/narr-qz780r-b6le1a.mp3
@@ -624,6 +631,7 @@ audio/voice/ok-2zkhau-kbseiq.mp3
 audio/voice/ok-6ymow5-bbobrz.mp3
 audio/voice/ok-7wdm3h-west20.mp3
 audio/voice/ok-8oxxzw-rr4gw5.mp3
+audio/voice/ok-bokjg8-r9z1mn.mp3
 audio/voice/ok-eqz5ml-ve9p5o.mp3
 audio/voice/ok-ix24ff-l19h2.mp3
 audio/voice/ok-maiwgj-6h9zo6.mp3
@@ -632,7 +640,6 @@ audio/voice/ok-q4w987-1rzbcb8.mp3
 audio/voice/ok-qbgeti-1kodj45.mp3
 audio/voice/ok-qqkw1e-o2tkq2.mp3
 audio/voice/ok-r5p11f-s5b0wx.mp3
-audio/voice/ok-s2o7q3-1b9dpxa.mp3
 audio/voice/ok-seeoh0-1g3bd2n.mp3
 audio/voice/ok-tcxjud-1sl0sbu.mp3
 audio/voice/ok-ur08b6-410nw2.mp3
@@ -674,8 +681,8 @@ audio/voice/tak-aywxxz-1uykzr.mp3
 audio/voice/tak-cjfdp2-1ildvzz.mp3
 audio/voice/tak-dy6p2u-1h260w8.mp3
 audio/voice/tak-elqyzw-vofglr.mp3
+audio/voice/tak-iltdic-1919din.mp3
 audio/voice/tak-nuz1ph-2xo415.mp3
-audio/voice/tak-phnp9b-w0fx8i.mp3
 audio/voice/tak-pj9q19-1oe4yuy.mp3
 audio/voice/tak-qtsjaa-1j76r97.mp3
 audio/voice/tak-tf9b75-1jw99hl.mp3
@@ -689,6 +696,7 @@ audio/voice/yeoul-a-10q33at-wbh5ot.mp3
 audio/voice/yeoul-a-11gldk6-1pxwiyo.mp3
 audio/voice/yeoul-a-1269an2-mu4eea.mp3
 audio/voice/yeoul-a-1274a2x-b6amma.mp3
+audio/voice/yeoul-a-12b1mo2-1130m6f.mp3
 audio/voice/yeoul-a-12f6ah5-129dfwm.mp3
 audio/voice/yeoul-a-12racqb-1rzvqqe.mp3
 audio/voice/yeoul-a-12u83az-1qndhh0.mp3
@@ -795,6 +803,7 @@ audio/voice/yeoul-a-cyc0ci-gbqyir.mp3
 audio/voice/yeoul-a-e7pj7y-19qleql.mp3
 audio/voice/yeoul-a-etmx4l-1e0hwj8.mp3
 audio/voice/yeoul-a-g32lm6-c755zy.mp3
+audio/voice/yeoul-a-gjpigd-erecrn.mp3
 audio/voice/yeoul-a-gmdgmb-12mfycz.mp3
 audio/voice/yeoul-a-gnfo8x-1dxz5em.mp3
 audio/voice/yeoul-a-gp98wn-1eizgnt.mp3
@@ -857,6 +866,7 @@ audio/voice/yeoul-b-10q33at-1ru95sx.mp3
 audio/voice/yeoul-b-11gldk6-7gou82.mp3
 audio/voice/yeoul-b-1269an2-9eibst.mp3
 audio/voice/yeoul-b-1274a2x-1tjvqcq.mp3
+audio/voice/yeoul-b-12b1mo2-1c6yjf1.mp3
 audio/voice/yeoul-b-12f6ah5-1mapuj6.mp3
 audio/voice/yeoul-b-12racqb-it0r6i.mp3
 audio/voice/yeoul-b-12u83az-6te9h.mp3
@@ -963,6 +973,7 @@ audio/voice/yeoul-b-cyc0ci-1168lem.mp3
 audio/voice/yeoul-b-e7pj7y-1speq29.mp3
 audio/voice/yeoul-b-etmx4l-1x86dti.mp3
 audio/voice/yeoul-b-g32lm6-solsgx.mp3
+audio/voice/yeoul-b-gjpigd-1re3edf.mp3
 audio/voice/yeoul-b-gmdgmb-1b2qhmi.mp3
 audio/voice/yeoul-b-gnfo8x-djzur1.mp3
 audio/voice/yeoul-b-gp98wn-18a2l47.mp3
@@ -1024,6 +1035,7 @@ chars/maru.glb
 chars/teacher-gil.glb
 chars/teacher-ok.glb
 chars/tex/beodeul.webp
+chars/tex/gym.webp
 chars/tex/kid1.webp
 chars/tex/kid10.webp
 chars/tex/kid11.webp
@@ -1049,6 +1061,7 @@ chars/tex/staff3.webp
 chars/tex/tak.webp
 chars/yeoul-a.glb
 chars/yeoul-b.glb
+cuts/box.glb
 cuts/darae-wait.webp
 cuts/door.webp
 cuts/gil-surprise.webp
@@ -1075,6 +1088,7 @@ cuts/slipper.glb
 cuts/sodam-surprise.webp
 cuts/speech.webp
 cuts/staff1-surprise.webp
+cuts/wet.glb
 cuts/yeoul-a-calm.webp
 cuts/yeoul-a-sorry.webp
 cuts/yeoul-a-surprise.webp
@@ -1098,6 +1112,12 @@ portraits/darae-calm-bare.webp
 portraits/darae-calm.webp
 portraits/darae-hurt-bare.webp
 portraits/darae-hurt.webp
+portraits/finale/ending-a-tall.webp
+portraits/finale/ending-a.webp
+portraits/finale/ending-b-tall.webp
+portraits/finale/ending-b.webp
+portraits/finale/planner-tall.webp
+portraits/finale/planner.webp
 portraits/maru-calm-bare.webp
 portraits/maru-calm.webp
 portraits/maru-smile-bare.webp

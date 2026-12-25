@@ -503,16 +503,21 @@
  },
  "actors": {
   "yeoul": {
-   "model": "yeoul-a"
+   "model": "yeoul-a",
+   "shoe": "#2FA39A"
   },
   "yeoul-b": {
-   "model": "yeoul-b"
+   "model": "yeoul-b",
+   "shoe": "#E0566B"
   },
   "maru": {
-   "model": "maru"
+   "model": "maru",
+   "shoe": "#F0843F",
+   "pack": "#34467F"
   },
   "darae": {
-   "model": "darae"
+   "model": "darae",
+   "shoe": "#A98BD6"
   },
   "gil": {
    "model": "teacher-gil"
@@ -522,71 +527,101 @@
   },
   "sodam": {
    "model": "yeoul-b",
-   "texture": "tex/sodam.webp"
+   "texture": "tex/sodam.webp",
+   "shoe": "#5FA8D8"
   },
   "kid1": {
    "model": "yeoul-a",
-   "texture": "tex/kid1.webp"
+   "texture": "tex/kid1.webp",
+   "shoe": "#E4573D"
   },
   "kid2": {
    "model": "yeoul-b",
-   "texture": "tex/kid2.webp"
+   "texture": "tex/kid2.webp",
+   "shoe": "#F2B632"
   },
   "kid3": {
    "model": "maru",
-   "texture": "tex/kid3.webp"
+   "texture": "tex/kid3.webp",
+   "shoe": "#5B7FD6",
+   "pack": "#E3B04B"
   },
   "kid4": {
    "model": "darae",
-   "texture": "tex/kid4.webp"
+   "texture": "tex/kid4.webp",
+   "shoe": "#7C8FD9"
   },
   "kid5": {
    "model": "yeoul-a",
-   "texture": "tex/kid5.webp"
+   "texture": "tex/kid5.webp",
+   "shoe": "#55648F"
   },
   "kid6": {
    "model": "yeoul-b",
-   "texture": "tex/kid6.webp"
+   "texture": "tex/kid6.webp",
+   "shoe": "#F0A08C"
   },
   "kid7": {
    "model": "maru",
-   "texture": "tex/kid7.webp"
+   "texture": "tex/kid7.webp",
+   "shoe": "#9CC555",
+   "pack": "#5E9E86"
   },
   "kid8": {
    "model": "darae",
-   "texture": "tex/kid8.webp"
+   "texture": "tex/kid8.webp",
+   "shoe": "#7FB2E5"
   },
   "kid9": {
    "model": "yeoul-a",
-   "texture": "tex/kid9.webp"
+   "texture": "tex/kid9.webp",
+   "shoe": "#4A4F5C"
   },
   "kid10": {
    "model": "yeoul-b",
-   "texture": "tex/kid10.webp"
+   "texture": "tex/kid10.webp",
+   "shoe": "#9A7FCB"
   },
   "kid11": {
    "model": "maru",
-   "texture": "tex/kid11.webp"
+   "texture": "tex/kid11.webp",
+   "shoe": "#5B78B8",
+   "pack": "#8C7CC0"
   },
   "kid12": {
    "model": "darae",
-   "texture": "tex/kid12.webp"
+   "texture": "tex/kid12.webp",
+   "shoe": "#8E6BBF"
   },
   "kid13": {
    "model": "yeoul-a",
-   "texture": "tex/kid13.webp"
+   "texture": "tex/kid13.webp",
+   "shoe": "#E59AB8"
   },
   "kid14": {
    "model": "yeoul-b",
-   "texture": "tex/kid14.webp"
+   "texture": "tex/kid14.webp",
+   "shoe": "#3FA66B"
   },
   "kid15": {
    "model": "maru",
-   "texture": "tex/kid15.webp"
+   "texture": "tex/kid15.webp",
+   "shoe": "#E9B44C",
+   "pack": "#D8705E"
   },
   "kid16": {
    "model": "darae",
-   "texture": "tex/kid16.webp"
+   "texture": "tex/kid16.webp",
+   "shoe": "#EE8FA0"
+  },
+  "gym": {
+   "model": "yeoul-a",
+   "texture": "tex/gym.webp",
+   "wear": [
+    "wear-body-gym",
+    "wear-gym"
+   ],
+   "shoe": "#3F7FD0"
   },
   "tak": {
    "model": "teacher-ok",
@@ -602,7 +637,8 @@
    "wear": [
     "wear-body",
     "wear-naru"
-   ]
+   ],
+   "shoe": "#D8362F"
   },
   "sandeul": {
    "model": "yeoul-b",
@@ -610,7 +646,8 @@
    "wear": [
     "wear-sandeul",
     "wear-note"
-   ]
+   ],
+   "shoe": "#C98A4B"
   },
   "beodeul": {
    "model": "darae",
@@ -618,7 +655,8 @@
    "bag": false,
    "wear": [
     "wear-beodeul"
-   ]
+   ],
+   "shoe": "#6FA84F"
   },
   "staff1": {
    "model": "teacher-gil",
