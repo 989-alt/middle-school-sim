@@ -127,8 +127,8 @@ areas/yard/6-1.webp
 areas/yard/6-2.webp
 areas/yard/area.json
 areas/yard/occluder.glb
-assets/index-CQ4Uzr6r.css
-assets/index-rpDQOPUV.js
+assets/index-C6aOK5vi.js
+assets/index-D9TO65hv.css
 audio/bgm/exam.mp3
 audio/bgm/lookback.mp3
 audio/bgm/school.mp3
@@ -1089,6 +1089,7 @@ icons/favicon.png
 icons/icon-192.png
 icons/icon-512.png
 index.html
+logo.webp
 manifest.webmanifest
 og-3.jpg
 portraits/beodeul-calm.webp
@@ -1144,4 +1145,5 @@ portraits/yeoul-b-smile-bare.webp
 portraits/yeoul-b-smile.webp
 portraits/yeoul-b-think-bare.webp
 portraits/yeoul-b-think.webp
+title-tall.webp
 title.webp
