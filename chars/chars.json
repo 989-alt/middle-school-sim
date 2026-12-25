@@ -588,6 +588,38 @@
    "model": "darae",
    "texture": "tex/kid16.webp"
   },
+  "tak": {
+   "model": "teacher-ok",
+   "texture": "tex/tak.webp",
+   "wear": [
+    "wear-body",
+    "wear-tak"
+   ]
+  },
+  "naru": {
+   "model": "yeoul-a",
+   "texture": "tex/naru.webp",
+   "wear": [
+    "wear-body",
+    "wear-naru"
+   ]
+  },
+  "sandeul": {
+   "model": "yeoul-b",
+   "texture": "tex/sandeul.webp",
+   "wear": [
+    "wear-sandeul",
+    "wear-note"
+   ]
+  },
+  "beodeul": {
+   "model": "darae",
+   "texture": "tex/beodeul.webp",
+   "bag": false,
+   "wear": [
+    "wear-beodeul"
+   ]
+  },
   "staff1": {
    "model": "teacher-gil",
    "texture": "tex/staff1.webp"
@@ -608,6 +640,14 @@
   "phone": [
    "phone",
    "sit_phone"
+  ],
+  "wear-note": [
+   "idle",
+   "walk",
+   "run",
+   "talk",
+   "phone",
+   "surprise"
   ]
  }
 }
